@@ -1,5 +1,17 @@
 [
   {
+    "id": "2c8e995d2f",
+    "title": "Проверка?",
+    "category": "Электроника и устройства",
+    "prompt": "Проверка?",
+    "answer": "Проверка!",
+    "detected_labels": [],
+    "note": "Да.",
+    "device_label": "Ручной ввод",
+    "author_email": "operator@visionhub.local",
+    "created_at": "2026-12-14 16:34:08"
+  },
+  {
     "id": "0ff81b3f98",
     "title": "Что лежит на рабочем столе передо мной?",
     "category": "Электроника и устройства",
