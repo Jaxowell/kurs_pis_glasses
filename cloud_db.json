@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "89b74207f6",
+    "title": "Проверка",
+    "category": "Электроника и устройства",
+    "prompt": "Проверка",
+    "answer": "Проверка!",
+    "detected_labels": [],
+    "note": "",
+    "device_label": "Ручной ввод",
+    "author_email": "redcliff22@kadr-vision.ru",
+    "created_at": "2026-12-14 21:45:00"
+  }
+]
